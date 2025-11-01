@@ -122,6 +122,7 @@ const int s_boxes[8][64] = {
           2,  1, 14,  7,  4, 10,  8, 13, 15, 12,  9,  0,  3,  5,  6, 11}
 };
 
+/*MACROS are for enhancing the encryption and decryption speed*/
 #define LEFT_CIRCULAR_SHIFT_28(half, shift) ( \
     ( ((half) << ((shift) & 0x1F)) & 0x0FFFFFFF ) | \
     ( ((half) >> (28 - ((shift) & 0x1F))) & ((1U << ((shift) & 0x1F)) - 1U) ) \
@@ -381,4 +382,5 @@ int main(int argc, char **argv) {
 
     return 0;
 }
+
 
