@@ -1,8 +1,3 @@
-/*
- *      Author: YAHIA ABDALLA SABER ABDALLA 2101086
- *              MARIAM AHMED MOHAMED        2100433
- */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -386,3 +381,4 @@ int main(int argc, char **argv) {
 
     return 0;
 }
+
